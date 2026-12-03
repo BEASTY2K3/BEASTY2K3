@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="136" viewBox="0 0 640 136" role="img" aria-label="IT Skills for Employment">
+<rect x="0.5" y="0.5" width="639" height="135" rx="8" fill="#161b22" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="4" height="135" rx="2" fill="#58a6ff"/>
+<text x="30" y="38" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#e6edf3">IT Skills for Employment</text>
+<text x="610" y="38" text-anchor="end" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Training material</text>
+<text x="30" y="68" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="15" fill="#8b949e">275-slide course suite for Sasi College, served as a web app.</text>
+<rect x="30" y="88" width="52" height="26" rx="13" fill="#1f2937"/><text x="56" y="105" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9">HTML</text><rect x="90" y="88" width="98" height="26" rx="13" fill="#1f2937"/><text x="139" y="105" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9">JavaScript</text><rect x="196" y="88" width="68" height="26" rx="13" fill="#1f2937"/><text x="230" y="105" text-anchor="middle" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="13" fill="#c9d1d9">Vercel</text>
+</svg>

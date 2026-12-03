@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Hari Vignesh A — AI / GenAI Engineer and Full-Stack Developer (Python + React)" width="100%" />
 
 <a href="https://github.com/BEASTY2K3/BEASTY2K3">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=6366F1&center=true&vCenter=true&width=720&height=48&lines=Building+multi-agent+AI+systems+with+LangGraph+%26+AutoGen;RAG+%C2%B7+MCP+%C2%B7+LLM+APIs+%C2%B7+Computer+Vision;Full-stack+with+React%2C+Next.js+%26+FastAPI;Open+to+relocation+%C2%B7+onsite+%C2%B7+hybrid+%C2%B7+remote" alt="Typing animation: multi-agent AI systems, RAG, MCP, full-stack React and FastAPI, open to relocation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&amp;color=6366F1&amp;center=true&amp;vCenter=true&width=720&height=48&lines=Building+multi-agent+AI+systems+with+LangGraph+%26+AutoGen;RAG+%C2%B7+MCP+%C2%B7+LLM+APIs+%C2%B7+Computer+Vision;Full-stack+with+React%2C+Next.js+%26+FastAPI;Open+to+relocation+%C2%B7+onsite+%C2%B7+hybrid+%C2%B7+remote" alt="Typing animation: multi-agent AI systems, RAG, MCP, full-stack React and FastAPI, open to relocation" />
 </a>
 
 <p>
@@ -68,10 +68,10 @@ A production app for a club where **people upload photos of traffic violations o
 <img src="assets/hdr-projects.svg" alt="Featured projects" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/BEASTY2K3/mars-lens"><img src="assets/card-marslens.svg" alt="MarsLens — multimodal AI Mars exploration platform (NASA Space Apps 2025)" width="49%" /></a>
-  <a href="https://colorist-tau.vercel.app"><img src="assets/card-colorist.svg" alt="The Colorist — styling studio website" width="49%" /></a>
-  <a href="https://sasi-it.vercel.app"><img src="assets/card-sasiit.svg" alt="IT Skills for Employment — training material" width="49%" /></a>
-  <a href="https://qaroo2.vercel.app"><img src="assets/card-qaroo.svg" alt="Qaroo India — tech academy and consultancy website" width="49%" /></a>
+  <a href="https://github.com/BEASTY2K3/mars-lens"><img src="assets/card-marslens.svg" alt="MarsLens — multimodal AI Mars exploration platform (NASA Space Apps 2025)" width="100%" /></a>
+  <a href="https://colorist-tau.vercel.app"><img src="assets/card-colorist.svg" alt="The Colorist — styling studio website" width="100%" /></a>
+  <a href="https://sasi-it.vercel.app"><img src="assets/card-sasiit.svg" alt="IT Skills for Employment — training material" width="100%" /></a>
+  <a href="https://qaroo2.vercel.app"><img src="assets/card-qaroo.svg" alt="Qaroo India — tech academy and consultancy website" width="100%" /></a>
 </p>
 
 <p align="center"><sub>Code: <a href="https://github.com/BEASTY2K3/mars-lens">mars-lens</a> · <a href="https://github.com/BEASTY2K3/colorist">colorist</a> · <a href="https://github.com/BEASTY2K3/SasiIT">SasiIT</a> · <a href="https://github.com/BEASTY2K3/qaroo2">qaroo2</a> — plus other work (AI sign-language translation, a Flutter/Firebase app for a Tamil Nadu government organization, commercial web apps) in private repos.</sub></p>
@@ -82,9 +82,9 @@ A production app for a club where **people upload photos of traffic violations o
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=BEASTY2K3&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0b1224&title_color=22d3ee&text_color=cbd5e1&icon_color=f472b6&ring_color=818cf8&border_radius=16" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=BEASTY2K3&show_icons=true&hide_border=true&include_all_commits=true&bg_color=f8fafc&title_color=0e7490&text_color=334155&icon_color=be185d&ring_color=6366f1&border_radius=16" />
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=BEASTY2K3&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0b1224&title_color=22d3ee&text_color=cbd5e1&icon_color=f472b6&ring_color=818cf8&border_radius=16" alt="GitHub stats" width="49%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BEASTY2K3&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BEASTY2K3&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BEASTY2K3&theme=tokyonight" alt="GitHub profile details" width="49%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=BEASTY2K3&layout=compact&hide_border=true&bg_color=0b1224&title_color=22d3ee&text_color=cbd5e1&border_radius=16" />
@@ -116,9 +116,9 @@ A production app for a club where **people upload photos of traffic violations o
 <p align="center">
   <a href="https://leetcode.com/u/harivignesh2k3">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/harivignesh2k3?theme=dark&font=Karma&ext=heatmap" />
-    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/harivignesh2k3?theme=light&font=Karma&ext=heatmap" />
-    <img src="https://leetcard.jacoblin.cool/harivignesh2k3?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats for harivignesh2k3" width="80%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/harivignesh2k3?theme=dark&font=Karma" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/harivignesh2k3?theme=light&font=Karma" />
+    <img src="https://leetcard.jacoblin.cool/harivignesh2k3?theme=dark&font=Karma" alt="LeetCode stats for harivignesh2k3" width="80%" />
   </picture>
   </a>
 </p>

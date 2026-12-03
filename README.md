@@ -12,7 +12,7 @@
   <a href="https://leetcode.com/u/harivignesh2k3"><img src="https://img.shields.io/badge/LeetCode-harivignesh2k3-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
-<img src="https://img.shields.io/badge/%F0%9F%93%8D_Coimbatore%2C_Tamil_Nadu%2C_India-1e293b?style=flat-square" alt="Location: Coimbatore, Tamil Nadu, India" />
+<img src="https://img.shields.io/badge/Coimbatore%2C_Tamil_Nadu%2C_India-1e293b?style=flat-square" alt="Location: Coimbatore, Tamil Nadu, India" />
 <img src="https://img.shields.io/badge/Open_to-relocation-22d3ee?style=flat-square&labelColor=1e293b" alt="Open to relocation" />
 <img src="https://img.shields.io/badge/Work_mode-onsite_%C2%B7_hybrid_%C2%B7_remote-818cf8?style=flat-square&labelColor=1e293b" alt="Open to onsite, hybrid and remote roles" />
 
@@ -24,10 +24,10 @@
 
 I’m an **AI / GenAI engineer and full-stack developer** based in Coimbatore. I design **multi-agent systems and LLM-powered products** with LangGraph, AutoGen, RAG and MCP, and I ship them end to end — **React / Next.js** on the front, **Python / FastAPI** on the back (roughly 50/50 frontend and backend).
 
-- 🎓 **B.Tech, Artificial Intelligence & Data Science** — Kathir College of Engineering, Coimbatore (2021 – 2025)
-- 🧠 **~3 years** in AI & Python · **~4 years** in machine learning — ML frameworks, NLP, computer vision and model training
-- 🧑‍🏫 **Freelance corporate trainer** — 50+ sessions for 3,000+ students and faculty
-- 🌍 Open to **relocation** and to **onsite, hybrid or remote** roles
+- **B.Tech, Artificial Intelligence & Data Science** — Kathir College of Engineering, Coimbatore (2021 – 2025)
+- **~3 years** in AI & Python · **~4 years** in machine learning — ML frameworks, NLP, computer vision and model training
+- **Freelance corporate trainer** — 50+ sessions for 3,000+ students and faculty
+- Open to **relocation** and to **onsite, hybrid or remote** roles
 
 <img src="assets/at-a-glance.svg" alt="At a glance: ~3 years AI and Python, ~4 years ML, 50+ training sessions, 3,000+ students and faculty" width="100%" />
 
@@ -35,7 +35,7 @@ I’m an **AI / GenAI engineer and full-stack developer** based in Coimbatore. I
 
 <img src="assets/hdr-flagship.svg" alt="Flagship project" width="100%" />
 
-### 🚦 Traffic-Grievance AI — built from scratch, in production
+### Traffic-Grievance AI — built from scratch, in production
 
 A production app for a club where **people upload photos of traffic violations or road issues**. A team of **agentic LLMs (AutoGen) analyzes each image, a LangGraph workflow orchestrates the review, and the report goes to the relevant people** — turning a photo into an actionable complaint without manual triage.
 
@@ -47,15 +47,15 @@ A production app for a club where **people upload photos of traffic violations o
 
 <img src="assets/hdr-stack.svg" alt="Tech stack" width="100%" />
 
-**🤖 GenAI & agents**
+**GenAI & agents**
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/LangGraph-6366F1?style=for-the-badge" alt="LangGraph" /> <img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge" alt="AutoGen" /> <img src="https://img.shields.io/badge/RAG-0ea5e9?style=for-the-badge" alt="RAG" /> <img src="https://img.shields.io/badge/MCP-7c3aed?style=for-the-badge" alt="Model Context Protocol" /> <img src="https://img.shields.io/badge/LLM_APIs-db2777?style=for-the-badge" alt="LLM APIs" /> <img src="https://img.shields.io/badge/Multi--Agent_Systems-059669?style=for-the-badge" alt="Multi-agent systems" />
 
-**📊 ML & data**
+**ML & data**
 
 <img src="https://img.shields.io/badge/Machine_Learning-f97316?style=for-the-badge" alt="Machine Learning" /> <img src="https://img.shields.io/badge/Deep_Learning-e11d48?style=for-the-badge" alt="Deep Learning" /> <img src="https://img.shields.io/badge/NLP-0891b2?style=for-the-badge" alt="NLP" /> <img src="https://img.shields.io/badge/Computer_Vision-65a30d?style=for-the-badge" alt="Computer Vision" /> <img src="https://img.shields.io/badge/Data_Science-ca8a04?style=for-the-badge" alt="Data Science" /> <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
 
-**💻 Languages, frameworks & tools**
+**Languages, frameworks & tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,fastapi,react,ts,js,nextjs,nodejs,express,java,git,docker,vercel&perline=12" alt="Python, FastAPI, React, TypeScript, JavaScript, Next.js, Node.js, Express, Java, Git, Docker, Vercel" />
@@ -127,9 +127,9 @@ A production app for a club where **people upload photos of traffic violations o
 
 <img src="assets/hdr-experience.svg" alt="Experience and training" width="100%" />
 
-- 🏢 **Software Development Engineer**, Crescenda Technologies, Coimbatore — Python backends, APIs, AI/ML and computer-vision components, LLM integration and agent workflows *(Feb 2023 – Oct 2026)*
-- 🧑‍🏫 **Freelance Corporate Trainer** — 50+ sessions for 3,000+ students and faculty
-- 🤝 **Leadership** — Charter President, Rotaract Club of Kathir College of Engineering (coordinated 40+ service projects)
+- **Software Development Engineer**, Crescenda Technologies, Coimbatore — Python backends, APIs, AI/ML and computer-vision components, LLM integration and agent workflows *(Feb 2023 – Oct 2026)*
+- **Freelance Corporate Trainer** — 50+ sessions for 3,000+ students and faculty
+- **Leadership** — Charter President, Rotaract Club of Kathir College of Engineering (coordinated 40+ service projects)
 
 <br />
 

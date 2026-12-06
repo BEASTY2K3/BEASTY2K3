@@ -1,0 +1,25 @@
+name: Refresh LeetCode card
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render practice card
+        run: python3 scripts/update_practice.py
+      - name: Commit if the numbers changed
+        run: |
+          if git diff --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/practice-*.svg scripts/leetcode.json
+          git commit -m "chore: refresh LeetCode card"
+          git push
